@@ -1,0 +1,2 @@
+# -Assessing-SVI-Based-Inter-VLAN-Routing-Performance-in-Networks-with-First-Hop-Redundancy-Protocols-
+This dissertation investigates the performance of Switched Virtual Interface (SVI)-based Inter-VLAN routing in combination with three major First Hop Redundancy Protocols (FHRPs): Hot Standby Router Protocol (HSRP), Virtual Router Redundancy Protocol (VRRP), and Gateway Load Balancing Protocol (GLBP). 
